@@ -20,4 +20,4 @@ I enjoy playing chess even though it can be frustrating at times.
 ## Chess openings
 
 [Learn more about chess openings](openings.html)
-![Chessboard](chess.jpg)
+![Chessboard](chess.png)
